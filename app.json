@@ -1,8 +1,8 @@
 {
   "appName": "Digital Nest",
   "packageId": "com.mohcin.digitalnest",
-  "versionCode": 2,
-  "versionName": "1.1.0",
+  "versionCode": 4,
+  "versionName": "1.2.0",
   "backgroundColor": "#0E1330",
   "privacyUrl": "https://mona00998.github.io/privacy.html",
   "configUrl": "https://mona00998.github.io/config.json"
